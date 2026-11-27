@@ -19,9 +19,10 @@ on a 1200×630 background.
 
 Validate with `python tests/check_seo.py` plus the existing homepage, blog, Partnerships
 and analytics checks. GitHub Pages domain settings are separate from the source:
-Enforce HTTPS was enabled on 2026-11-27. The remaining DNS step is to set `www`
-CNAME to `ulfhar.github.io`, retain `points.gs` as the custom domain, and wait for
-a valid certificate covering `www`. Check all four HTTP/HTTPS and
+Enforce HTTPS was enabled on 2026-11-27. The GoDaddy `www` CNAME was corrected to
+`ulfhar.github.io` on the same date and validated by GitHub's DNS health check.
+The custom domain remains `points.gs`; TLS certificate provisioning was restarted
+to include `www`. Check all four HTTP/HTTPS and
 apex/www variants; the final destination must be `https://points.gs/`.
 
 Shared UI buttons: use `css/buttons.css` and follow [the button rules](docs/buttons.md). Keep page-specific CSS limited to layout; do not introduce another button theme.
