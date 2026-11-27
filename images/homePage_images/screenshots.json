@@ -1,0 +1,164 @@
+[
+  {
+    "original": "images/homePage_images/0aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-1-480.webp",
+        "width": 480,
+        "bytes": 9474
+      },
+      {
+        "src": "images/homePage_images/screenshot-1-800.webp",
+        "width": 800,
+        "bytes": 19560
+      },
+      {
+        "src": "images/homePage_images/screenshot-1-1200.webp",
+        "width": 1200,
+        "bytes": 34080
+      },
+      {
+        "src": "images/homePage_images/screenshot-1-1600.webp",
+        "width": 1600,
+        "bytes": 49782
+      }
+    ]
+  },
+  {
+    "original": "images/homePage_images/1aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-2-480.webp",
+        "width": 480,
+        "bytes": 7398
+      },
+      {
+        "src": "images/homePage_images/screenshot-2-800.webp",
+        "width": 800,
+        "bytes": 14590
+      },
+      {
+        "src": "images/homePage_images/screenshot-2-1200.webp",
+        "width": 1200,
+        "bytes": 23896
+      },
+      {
+        "src": "images/homePage_images/screenshot-2-1600.webp",
+        "width": 1600,
+        "bytes": 32682
+      }
+    ]
+  },
+  {
+    "original": "images/homePage_images/2aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-3-480.webp",
+        "width": 480,
+        "bytes": 15954
+      },
+      {
+        "src": "images/homePage_images/screenshot-3-800.webp",
+        "width": 800,
+        "bytes": 36902
+      },
+      {
+        "src": "images/homePage_images/screenshot-3-1200.webp",
+        "width": 1200,
+        "bytes": 68784
+      },
+      {
+        "src": "images/homePage_images/screenshot-3-1600.webp",
+        "width": 1600,
+        "bytes": 102438
+      }
+    ]
+  },
+  {
+    "original": "images/homePage_images/3aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-4-480.webp",
+        "width": 480,
+        "bytes": 13368
+      },
+      {
+        "src": "images/homePage_images/screenshot-4-800.webp",
+        "width": 800,
+        "bytes": 28046
+      },
+      {
+        "src": "images/homePage_images/screenshot-4-1200.webp",
+        "width": 1200,
+        "bytes": 48958
+      },
+      {
+        "src": "images/homePage_images/screenshot-4-1600.webp",
+        "width": 1600,
+        "bytes": 70718
+      }
+    ]
+  },
+  {
+    "original": "images/homePage_images/4aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-5-480.webp",
+        "width": 480,
+        "bytes": 23380
+      },
+      {
+        "src": "images/homePage_images/screenshot-5-800.webp",
+        "width": 800,
+        "bytes": 52706
+      },
+      {
+        "src": "images/homePage_images/screenshot-5-1200.webp",
+        "width": 1200,
+        "bytes": 95896
+      },
+      {
+        "src": "images/homePage_images/screenshot-5-1600.webp",
+        "width": 1600,
+        "bytes": 142752
+      }
+    ]
+  },
+  {
+    "original": "images/homePage_images/5aa.png",
+    "width": 3120,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "images/homePage_images/screenshot-6-480.webp",
+        "width": 480,
+        "bytes": 22452
+      },
+      {
+        "src": "images/homePage_images/screenshot-6-800.webp",
+        "width": 800,
+        "bytes": 49550
+      },
+      {
+        "src": "images/homePage_images/screenshot-6-1200.webp",
+        "width": 1200,
+        "bytes": 86680
+      },
+      {
+        "src": "images/homePage_images/screenshot-6-1600.webp",
+        "width": 1600,
+        "bytes": 125482
+      }
+    ]
+  }
+]

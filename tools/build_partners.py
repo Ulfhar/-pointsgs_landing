@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 
 from analytics_snippet import analytics_head
+from seo_data import fragment, organization, game, person
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,9 +19,9 @@ def root_links(fragment):
 
 
 def build():
-    header = root_links((ROOT / 'header.html').read_text(encoding='utf-8'))
+    header = root_links(fragment('header'))
     header = header.replace('href="/partners/"', 'href="/partners/" aria-current="page"')
-    footer = root_links((ROOT / 'footer.html').read_text(encoding='utf-8'))
+    footer = root_links(fragment('footer'))
     # This page has no translated counterpart; offer explicit destinations instead.
     footer = re.sub(r'<div class="footer-section">\s*<h4>Language</h4>.*?</div>\s*</div>',
                     '<div class="footer-section"><h4>Explore</h4><div class="legal-links">'
@@ -34,13 +35,7 @@ def build():
              'url': 'https://points.gs/partners/', 'name': 'Lumen Grove — Publishing & Partnerships | POINTS.GS',
              'inLanguage': 'en', 'about': {'@id': 'https://points.gs/#lumen-grove'},
              'publisher': {'@id': 'https://points.gs/#organization'}},
-            {'@type': 'VideoGame', '@id': 'https://points.gs/#lumen-grove', 'name': 'Lumen Grove',
-             'genre': 'Cozy forest farming', 'operatingSystem': 'Android', 'applicationCategory': 'GameApplication',
-             'isAccessibleForFree': True,
-             'url': 'https://play.google.com/store/apps/details?id=comPointsGameForge.FarFarForest',
-             'publisher': {'@id': 'https://points.gs/#organization'}},
-            {'@type': 'Organization', '@id': 'https://points.gs/#organization', 'name': 'Points Game Studio',
-             'alternateName': 'POINTS.GS', 'url': 'https://points.gs/', 'email': 'info@points.gs'}
+            game(), organization(), person()
         ]}
     replacements = {
         'HEADER': header, 'FOOTER': footer,

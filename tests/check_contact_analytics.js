@@ -6,7 +6,7 @@ const vm = require('node:vm');
 
 const root = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-assert.match(html, /<script src="js\/home-contact\.js(?:\?[^"\s]+)?"><\/script>/, 'Home must load its actual contact controller');
+assert.match(html, /<script src="\/?js\/home-contact\.js(?:\?[^"\s]+)?"><\/script>/, 'Home must load its actual contact controller');
 const controllers = {
     home: fs.readFileSync(path.join(root, 'js/home-contact.js'), 'utf8'),
     partners: fs.readFileSync(path.join(root, 'js/home-contact.js'), 'utf8'),

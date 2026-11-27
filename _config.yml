@@ -1,0 +1,10 @@
+# GitHub Pages publishes the generated site, not build inputs or draft content.
+exclude:
+  - tools
+  - tests
+  - templates
+  - blog
+  - docs
+  - README.md
+  - homepage-update.md
+  - .tmp

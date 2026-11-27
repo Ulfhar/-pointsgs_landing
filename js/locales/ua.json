@@ -353,7 +353,7 @@
   "news7_closing_see_you": "Побачимось у гаю.",
   "news7_cta_btn": "Завітайте до Lumen Grove у Google Play",
   "news6_trust_6": "Воно належатиме іграм, які вміють заслужити довіру гравця: прогресом без тиску, системами, які не карають за паузу, і світами, куди хочеться повертатися не через страх щось втратити, а тому що там спокійно бути.",
-  "home_meta_title": "Lumen Grove — лісова ферма | Android, iOS планується | Points.GS",
+  "home_meta_title": "Lumen Grove — затишна лісова ферма для Android | Points.GS",
   "home_meta_description": "Lumen Grove — затишна лісова ферма від Points Game Studio. Уже на Android; iOS планується. Вирощуй рослини, збирай Світло й допомагай Чарівному Дубу рости.",
   "home_hero_title": "Lumen Grove",
   "home_watch_btn": "▶ Подивитися геймплей",
@@ -374,5 +374,9 @@
   "home_partnerships": "Partnerships — видавництво та розвиток гри →",
   "home_contact_topic": "Тема",
   "home_contact_topic_general": "Загальне звернення",
-  "home_contact_topic_partnership": "Партнерство / запит презентації"
+  "home_contact_topic_partnership": "Партнерство / запит презентації",
+  "home_faq_q4": "Чи можна грати в Lumen Grove безкоштовно?",
+  "home_faq_a4": "Lumen Grove можна безкоштовно завантажити й грати на Android. У грі є внутрішні покупки та реклама за винагороду.",
+  "home_faq_q5": "Які мови підтримує гра?",
+  "home_faq_a5": "Lumen Grove підтримує англійську та українську мови."
 }

@@ -18,6 +18,7 @@ from urllib.parse import unquote, urlencode, urlsplit
 from html_tree import Node, parse, remove_where, set_text
 from analytics_snippet import analytics_head
 from event_themes import load_themes, body_attributes, header_art, decorate_content
+from seo_data import fragment, organization, person as author_person
 
 ROOT = Path(__file__).resolve().parents[1]
 BOGDAN_PROFILE_URL = "https://www.linkedin.com/in/bogdan-kagitin-84bb06127/"
@@ -197,14 +198,15 @@ def rewrite_links(tree, prefix, posts, language):
 def header_footer(language, page, media, posts, languages=None):
     languages = list(COPY) if languages is None else languages
     prefix = "../" if language == "uk" else ""
-    header = parse((ROOT / "header.html").read_text(encoding="utf-8"))
-    footer = parse((ROOT / "footer.html").read_text(encoding="utf-8"))
+    header = parse(fragment("header"))
+    footer = parse(fragment("footer"))
     for node in header.walk():
         if node.tag == "nav":
             node.attrs["aria-label"] = "Main navigation" if language == "en" else "Основна навігація"
         if node.tag == "a" and node.attrs.get("href") == "devlog.html":
             set_text(node, COPY[language]["blog"])
-            node.attrs["aria-current"] = "page"
+            if page != "index":
+                node.attrs["aria-current"] = "page"
         if language == "uk" and node.tag == "a" and node.text().strip() == "About Us":
             set_text(node, "Про нас")
         if language == "uk" and node.tag == "a" and node.attrs.get("href") == "press-kit.html":
@@ -224,6 +226,10 @@ def header_footer(language, page, media, posts, languages=None):
                     node.data = escape(FOOTER_UK[value])
     rewrite_links(header, prefix, posts, language)
     rewrite_links(footer, prefix, posts, language)
+    if language == "uk":
+        for node in header.walk():
+            if node.tag == "a" and node.attrs.get("href") in ("/", "/#about"):
+                node.attrs["href"] = "/uk/" + ("#about" if node.attrs["href"].endswith("#about") else "")
     for section in (header, footer):
         for control in section.walk():
             if control.attrs.get("id") in ("switch-to-en", "switch-to-ua"):
@@ -237,11 +243,6 @@ def header_footer(language, page, media, posts, languages=None):
     for image in (n for n in header.walk() if n.tag == "img"):
         image.attrs["loading"] = "eager"
     return header.html(), footer.html()
-
-
-def organization(site_url):
-    return {"@type": "Organization", "@id": site_url + "/#organization", "name": "Points Game Studio",
-            "url": site_url + "/", "logo": {"@type": "ImageObject", "url": site_url + "/images/new_logo_points.png"}}
 
 
 def author_block(post, author, language, media, prefix):
@@ -605,8 +606,7 @@ def build(modified_date):
             cover_info = media[post["cover"]]
             image = cover_info.get("ogsrc", cover_info["src"])
             org = organization(site_url)
-            person = {"@type": "Person", "@id": site_url + "/#bogdan", "name": "Bogdan",
-                      "url": BOGDAN_PROFILE_URL, "jobTitle": "Game Developer"}
+            person = author_person()
             author = org if post["author"] == "studio" else person
             url = site_url + "/" + page_url(post, language)
             article = {"@type": "Article", "@id": url + "#article", "url": url,
@@ -660,7 +660,7 @@ def build(modified_date):
             {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": site_url + "/" + page_url(p, language), "name": p["title"][language]} for i, p in enumerate(published)]}]}
         list_image = media[published[0]["cover"]].get("ogsrc", media[published[0]["cover"]]["src"])
         values = {"language": language, "head": head(list_title, label["intro"], "devlog", language, list_image, list_schema, site_url), "prefix": prefix,
-                  "header": header, "footer": footer, "skip_label": e(label["skip"]), "blog_label": e(label["blog"]), "intro": e(label["intro"]),
+                  "header": header, "footer": footer, "skip_label": e(label["skip"]), "blog_label": e(label["blog"]), "list_heading": "Lumen Grove Blog" if language == "en" else "Блог Lumen Grove", "intro": e(label["intro"]),
                   "posts_label": e(label["posts"]), "cards": "\n".join(card(p, language, prepared[p["slug"]][2]) for p in published)}
         output = ROOT / page_url("devlog", language)
         relative = output.relative_to(ROOT).as_posix()
@@ -688,13 +688,14 @@ def build_sitemap(generated, changed_pages, site_url, modified_date, alternates_
     root = tree.getroot()
     # The English partnership page is maintained as standalone HTML. Keep its
     # canonical directory URL in every sitemap rebuild alongside the blog.
-    standalone = ["partners/"]
+    standalone = ["", "uk/", "press-kit.html", "partners/"]
+    alternates_by_path.update({key: {"en": "", "uk": "uk/"} for key in ("", "uk/")})
     managed = set(generated) | aliases | set(standalone)
     previous_dates = {}
     for entry in list(root):
         location = entry.find("{" + namespace + "}loc")
         relative = location.text.removeprefix(site_url + "/") if location is not None else ""
-        if relative in managed:
+        if relative in managed or relative == "terms.html":
             previous_date = entry.find("{" + namespace + "}lastmod")
             if previous_date is not None:
                 previous_dates[relative] = previous_date.text

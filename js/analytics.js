@@ -62,7 +62,7 @@
         if (/\/about\.html$/.test(path)) return 'about';
         if (/\/press-kit\.html$/.test(path)) return 'press_kit';
         if (/^\/partners(?:\/(?:index\.html)?|\.html)?$/.test(path)) return 'partnerships';
-        if (path === '/' || /\/index\.html$/.test(path)) return 'home';
+        if (path === '/' || path === '/uk/' || /\/index\.html$/.test(path)) return 'home';
         return 'other';
     }
 
