@@ -2,3 +2,4 @@ __pycache__/
 *.py[cod]
 /.tmp/
 /public/videos/hero-source.mp4
+/videos/banner-video.mp4

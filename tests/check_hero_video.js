@@ -18,12 +18,15 @@ class Events {
     }
 }
 
-function setup({ reduced = false, hidden = false, visible = true, observer = true, legacyMotion = false, present = true } = {}) {
+function setup({ reduced = false, hidden = false, visible = true, observer = true, legacyMotion = false, present = true,
+    event = 'auto', start = '', end = '', now = Date.parse('2026-11-27T12:00:00Z') } = {}) {
     const sources = ['public/videos/hero-loop.webm', 'public/videos/hero-loop.mp4']
-        .map(src => ({ dataset: { src } }));
+        .map(src => ({ dataset: { src, halloweenSrc: src.replace('hero-loop', 'hero-halloween-loop') } }));
     const video = new Events();
     Object.assign(video, {
         paused: true, muted: false, defaultMuted: false, preload: 'none',
+        poster: 'public/videos/hero-poster.jpg',
+        dataset: { halloweenPoster: 'public/videos/hero-halloween-poster.jpg' },
         loadCalls: 0, pauseCalls: 0, requests: [],
         querySelectorAll(selector) {
             assert.equal(selector, 'source[data-src]');
@@ -40,9 +43,12 @@ function setup({ reduced = false, hidden = false, visible = true, observer = tru
         }
     });
     const classes = new Set();
+    const properties = new Map();
+    const media = { style: { setProperty: (name, value) => properties.set(name, value) } };
     const hero = {
+        dataset: { heroEvent: event, halloweenStart: start, halloweenEnd: end },
         classList: { add: name => classes.add(name), remove: name => classes.delete(name) },
-        querySelector: selector => selector === '.home-hero-video' ? video : null,
+        querySelector: selector => selector === '.home-hero-video' ? video : selector === '.home-hero-media' ? media : null,
         getBoundingClientRect: () => visible ? { top: 0, bottom: 500 } : { top: 1000, bottom: 1500 }
     };
     const document = new Events();
@@ -53,7 +59,9 @@ function setup({ reduced = false, hidden = false, visible = true, observer = tru
         motion.addEventListener = undefined;
         motion.addListener = listener => Events.prototype.addEventListener.call(motion, 'change', listener);
     }
+    const timers = [];
     const window = {
+        setTimeout(callback, delay) { timers.push({ callback, delay }); },
         innerHeight: 800,
         matchMedia(query) {
             assert.equal(query, '(prefers-reduced-motion: reduce)');
@@ -68,14 +76,18 @@ function setup({ reduced = false, hidden = false, visible = true, observer = tru
         }
         observe(target) { assert.equal(target, hero); }
     }
-    const context = { document, window };
+    class Clock extends Date { static now() { return now; } }
+    const context = { document, window, Date: Clock };
     if (observer) {
         window.IntersectionObserver = IntersectionObserverMock;
         context.IntersectionObserver = IntersectionObserverMock;
     }
     vm.runInNewContext(controller, context, { filename: 'js/hero-video.js' });
     return {
-        video, sources,
+        video, sources, timers,
+        event: () => hero.dataset.activeHeroEvent,
+        poster: () => properties.get('--hero-poster'),
+        advanceTo(value) { now = Date.parse(value); timers.shift()?.callback(); },
         playing: () => classes.has('is-video-playing'),
         setReduced(value) { motion.matches = value; motion.dispatch('change'); },
         setHidden(value) { document.hidden = value; document.dispatch('visibilitychange'); },
@@ -250,6 +262,68 @@ test('Pages without a hero do not start media or throw', () => {
     const hero = setup({ present: false });
     assert.equal(hero.video.loadCalls, 0);
     assert.equal(hero.video.requests.length, 0);
+});
+
+test('The regular grove is the default until a Halloween period is configured', () => {
+    const hero = setup();
+    assert.equal(hero.event(), 'default');
+    assert.equal(hero.video.poster, 'public/videos/hero-poster.jpg');
+    assert.ok(hero.sources.every(source => !source.src.includes('halloween')));
+    assert.equal(hero.timers.length, 0);
+});
+
+test('A forced Halloween event switches both formats and the poster, including reduced motion', () => {
+    for (const reduced of [false, true]) {
+        const hero = setup({ event: 'halloween', reduced });
+        assert.equal(hero.event(), 'halloween');
+        assert.equal(hero.video.poster, 'public/videos/hero-halloween-poster.jpg');
+        assert.ok(hero.poster().includes('hero-halloween-poster.jpg'));
+        assert.ok(hero.sources.every(source => source.dataset.src.includes('hero-halloween-loop')));
+        assert.equal(hero.video.loadCalls, reduced ? 0 : 1);
+    }
+});
+
+test('A scheduled event includes its start, excludes its end, and switches while the page stays open', () => {
+    const start = '2026-10-24T00:00:00+03:00';
+    const end = '2026-11-04T00:00:00+02:00';
+    const hero = setup({ start, end, now: Date.parse(start) - 1000 });
+    assert.equal(hero.event(), 'default');
+    assert.equal(hero.timers[0].delay, 1000);
+    hero.advanceTo(start);
+    assert.equal(hero.event(), 'halloween');
+    assert.equal(hero.video.loadCalls, 2);
+    assert.ok(hero.sources.every(source => source.src.includes('halloween')));
+    hero.advanceTo(end);
+    assert.equal(hero.event(), 'default');
+    assert.equal(hero.video.loadCalls, 3);
+    assert.ok(hero.sources.every(source => !source.src.includes('halloween')));
+    assert.equal(hero.video.poster, 'public/videos/hero-poster.jpg');
+    assert.equal(hero.timers.length, 0);
+});
+
+test('Invalid, incomplete and reversed schedules keep the regular video without a timer', () => {
+    for (const [start, end] of [['bad', 'bad'], ['2026-10-24', ''], ['2026-11-04', '2026-10-24']]) {
+        const hero = setup({ start, end });
+        assert.equal(hero.event(), 'default');
+        assert.equal(hero.timers.length, 0);
+    }
+});
+
+test('Annual Halloween starts October 10 in Kyiv and restores the grove November 1 every year', () => {
+    for (const year of [2026, 2027]) {
+        for (const [instant, expected] of [
+            [`${year}-10-09T20:59:59Z`, 'default'],
+            [`${year}-10-09T21:00:00Z`, 'halloween'],
+            [`${year}-10-31T21:59:59Z`, 'halloween'],
+            [`${year}-10-31T22:00:00Z`, 'default'],
+            [`${year}-11-27T12:00:00Z`, 'default']
+        ]) {
+            const hero = setup({ start: '10-10', end: '11-01', now: Date.parse(instant) });
+            assert.equal(hero.event(), expected, instant);
+            assert.equal(hero.timers.length, 1, 'Annual schedule must keep a future check');
+            assert.ok(hero.timers[0].delay <= 2147483647, 'Timer must fit a browser signed 32-bit delay');
+        }
+    }
 });
 
 (async () => {

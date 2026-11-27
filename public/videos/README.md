@@ -1,19 +1,55 @@
 # Homepage hero media
 
-The homepage uses `hero-loop.webm` as its VP9 source, `hero-loop.mp4` as its H.264 fallback, and `hero-poster.jpg` before playback or when the video is disabled. Both video files contain the same silent loop; mobile uses the same clip with a CSS crop.
+The default homepage background is now the regular grove recording from `videos/banner-video.mp4`. The source recording is preserved locally and ignored by Git. `hero-loop.webm` is the VP9 source, `hero-loop.mp4` is the H.264 fallback, and `hero-poster.jpg` is displayed before playback or when motion is disabled. Mobile uses the same clip with a CSS crop.
+
+| Default asset | Dimensions | Duration / frame rate | Size |
+| --- | --- | --- | --- |
+| `hero-loop.webm` | 1440 × 618 | 8.6 s / 30 fps | 1,015,016 bytes |
+| `hero-loop.mp4` | 1440 × 618 | 8.6 s / 30 fps | 1,132,646 bytes |
+| `hero-poster.jpg` | 1440 × 618 | First output frame | 132,012 bytes |
+
+Both formats contain 258 frames and no audio. Both were fully decoded without errors. The regular source SHA-256 is `72B6805CA82E79CD97AFDB1229431A4B299CDAA7C30516154195B7B2F62B28B0` (35,676,640 bytes, approximately 8.61 s, 3120 × 1440).
+
+Rebuild from the repository root:
+
+```powershell
+python tools/optimize_hero_video.py --ffmpeg ".tmp/hero-media-tools/extracted/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
+```
+
+The crop remains `2100:900:600:300` to exclude the outer HUD, followed by 1440 × 618 scaling at 30 fps. A 0.6-second wrap dissolve joins the end to a held first frame, followed by source 0–0.6 seconds, preserving the footage's speed. For 8.6 seconds the body is source 0.6–8.6 seconds and the fade offset is 7.4 seconds. Audio and source metadata are removed; the MP4 uses faststart.
+
+## Seasonal selection
+
+The original Halloween files were copied byte-for-byte to `hero-halloween-loop.webm`, `hero-halloween-loop.mp4` and `hero-halloween-poster.jpg` before replacing the defaults.
+
+The `.home-hero` element in `index.html` configures selection:
+
+- `data-hero-event="auto"`: follow the configured period.
+- `data-halloween-start="10-10"`, `data-halloween-end="11-01"`, `data-event-timezone="Europe/Kyiv"`: show Halloween annually from October 10 at 00:00 through October 31; restore the regular grove November 1 at 00:00. October 10 is three weeks before October 31. The end date is exclusive; extend it if the game event lasts into November.
+- `data-hero-event="halloween"`: force the Halloween assets.
+- `data-hero-event="default"`: force the regular grove.
+- Empty dates disable the automatic event; full ISO timestamps with explicit offsets can define a one-off period instead.
+
+`js/hero-video.js` changes both sources and both poster treatments together. It uses Kyiv time regardless of the visitor's timezone, schedules future boundaries even after this year's event, and updates a page left open across a boundary. Reduced motion, hidden/offscreen pausing, and autoplay rejection still work with either set. Only the active video set is loaded.
+
+Run `node tests/check_hero_video.js` for playback and seasonal boundary checks, and `python tests/check_home.py` for homepage routes and content. Refresh asset and controller cache hashes in `index.html` after subsequent edits.
+
+## Preserved Halloween encoding
+
+The following records describe the original 10-second Halloween assets, now stored under the `hero-halloween-*` names.
 
 | Asset | Format | Dimensions | Duration / frame rate | Size |
 | --- | --- | --- | --- | --- |
-| `hero-loop.webm` | VP9 Profile 0, YUV420p | 1440 × 618 | 10.0 s / 30 fps | 1,147,341 bytes |
-| `hero-loop.mp4` | H.264 High, YUV420p, faststart | 1440 × 618 | 10.0 s / 30 fps | 1,352,505 bytes |
-| `hero-poster.jpg` | JPEG | 1440 × 618 | First frame of the optimized MP4 | 154,746 bytes |
+| `hero-halloween-loop.webm` | VP9 Profile 0, YUV420p | 1440 × 618 | 10.0 s / 30 fps | 1,147,341 bytes |
+| `hero-halloween-loop.mp4` | H.264 High, YUV420p, faststart | 1440 × 618 | 10.0 s / 30 fps | 1,352,505 bytes |
+| `hero-halloween-poster.jpg` | JPEG | 1440 × 618 | First frame of the optimized MP4 | 154,746 bytes |
 
-## Rebuild
+### Rebuild Halloween
 
 Place the original recording at `public/videos/hero-source.mp4`, then run from the repository root:
 
 ```powershell
-python tools/optimize_hero_video.py --ffmpeg ".tmp/hero-media-tools/extracted/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
+python tools/optimize_hero_video.py --source public/videos/hero-source.mp4 --duration 10 --output-prefix hero-halloween-loop --ffmpeg ".tmp/hero-media-tools/extracted/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe"
 ```
 
 `--ffmpeg-path` is an equivalent argument. A different FFmpeg executable can be used if it includes `libvpx-vp9` and `libx264`. The current portable executable is FFmpeg 7.1 from the `imageio-ffmpeg` 0.6.0 Windows wheel. The script does not install software or alter the recording; it replaces the three derived assets above.
@@ -26,7 +62,7 @@ The body contains source 0.6–10 seconds (9.4 seconds). The head contains sourc
 - MP4: `libx264`, CRF 25, `veryfast`, YUV420p, four encoding threads, `+faststart`.
 - Decoder and filter threads are limited to two. The poster is extracted from output frame zero with JPEG quality parameter `-q:v 2`.
 
-## Original and verification
+### Original and verification
 
 The source is 541,887,902 bytes: approximately 134.35 seconds, 3120 × 1440, H.264 at approximately 59.56 fps, with mono AAC audio. Its SHA-256 is:
 

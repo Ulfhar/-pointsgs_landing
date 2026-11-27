@@ -70,7 +70,7 @@
             inset: 0;
             z-index: 0;
             pointer-events: none;
-            background: #040a12 url('public/videos/hero-poster.jpg?v=ee95743ede10') center 52% / cover;
+            background: #040a12 var(--hero-poster, url('public/videos/hero-poster.jpg?v=7eb6eb34ee85')) center 52% / cover;
         }
 
         .home-hero-video {
@@ -179,7 +179,6 @@
 
         .home-platform-status { margin: 0 0 18px; color: #dce6ec; font-size: .95rem; font-weight: 600; line-height: 1.5; }
         .home-game-promo .home-platform-status { text-shadow: 0 2px 4px #040a12; }
-        .home-halloween-copy .home-platform-status { margin: 14px 0 0; }
 
         .home-promo-socials {
             display: inline-flex;
@@ -241,7 +240,7 @@
             outline-offset: 4px;
         }
 
-        #gameplay, #halloween, #contactForm { scroll-margin-top: 80px; }
+        #gameplay, #contactForm { scroll-margin-top: 80px; }
 
         .home-about-unified.partnership-contact-target[data-aos] {
             opacity: 1;
@@ -249,27 +248,7 @@
             transition: none;
         }
 
-        /* Seasonal spotlight uses the current game's artwork and existing palette. */
-        .home-halloween {
-            display: grid;
-            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-            align-items: center;
-            gap: 28px;
-            margin-top: 0 !important;
-            padding: 28px;
-            background: #162844;
-            border-radius: 16px;
-            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
-        }
-        .home-halloween-copy { min-width: 0; }
-        .home-halloween .home-section-kicker { color: #ffe0a0; }
-        .home-halloween .home-section-title { font-size: 1.55rem; line-height: 1.35; }
-        .home-halloween p { margin: 16px 0 20px; color: #c5d3e3; line-height: 1.65; }
-        .home-halloween > img { display: block; width: 100%; height: auto; border-radius: 12px; }
-        .home-halloween-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
-        .home-halloween-cta .home-teaser-more { display: inline-flex; align-items: center; min-height: 44px; }
         @media (max-width: 767px) {
-            .home-halloween { grid-template-columns: minmax(0, 1fr); padding: 20px; gap: 22px; }
             .home-hero-cta > .ui-button { --button-width: 100%; }
         }
         @media (prefers-reduced-motion: reduce) {
@@ -1052,11 +1031,12 @@ fetch("header.html?v=91821a0def62")
 </script>
 
 <!-- ===== Video hero with game icon and Google Play download banner ===== -->
-<header class="home-hero">
+<!-- Annual Halloween: October 10 through October 31, Kyiv time. Force with data-hero-event="halloween". -->
+<header class="home-hero" data-hero-event="auto" data-halloween-start="10-10" data-halloween-end="11-01" data-event-timezone="Europe/Kyiv">
     <div class="home-hero-media" aria-hidden="true">
-        <video class="home-hero-video" autoplay muted loop playsinline preload="none" poster="public/videos/hero-poster.jpg?v=ee95743ede10" width="1440" height="618" tabindex="-1" aria-hidden="true" disablepictureinpicture>
-            <source data-src="public/videos/hero-loop.webm?v=ede9d4631af2" type='video/webm; codecs="vp9"'>
-            <source data-src="public/videos/hero-loop.mp4?v=256bd2110bd9" type="video/mp4">
+        <video class="home-hero-video" autoplay muted loop playsinline preload="none" poster="public/videos/hero-poster.jpg?v=7eb6eb34ee85" data-halloween-poster="public/videos/hero-halloween-poster.jpg?v=ee95743ede10" width="1440" height="618" tabindex="-1" aria-hidden="true" disablepictureinpicture>
+            <source data-src="public/videos/hero-loop.webm?v=fd4f832e1b00" data-halloween-src="public/videos/hero-halloween-loop.webm?v=ede9d4631af2" type='video/webm; codecs="vp9"'>
+            <source data-src="public/videos/hero-loop.mp4?v=0a367ed1ede2" data-halloween-src="public/videos/hero-halloween-loop.mp4?v=256bd2110bd9" type="video/mp4">
         </video>
     </div>
     <div class="home-hero-content">
@@ -1092,7 +1072,7 @@ fetch("header.html?v=91821a0def62")
     </div>
     </div>
 </header>
-<script src="js/hero-video.js?v=31bade526ec5"></script>
+<script src="js/hero-video.js?v=20e1f705b94c"></script>
 
 <!-- ===== Showcase: large screenshots carousel sitting on its own ===== -->
 <section class="home-showcase" data-aos="zoom-in" data-aos-duration="900">
@@ -1115,25 +1095,6 @@ fetch("header.html?v=91821a0def62")
 </section>
 
 <main class="home-main" id="main-content">
-
-    <!-- Seasonal spotlight: update this block when the featured event changes. -->
-    <section id="halloween" class="home-section home-halloween" aria-labelledby="halloween-title">
-        <div class="home-halloween-copy">
-            <span class="home-section-kicker" data-i18n="home_halloween_kicker">Seasonal event · Now in the grove</span>
-            <h2 id="halloween-title" class="home-section-title" data-i18n="home_halloween_title">🎃 Halloween Has Arrived in Lumen Grove</h2>
-            <p data-i18n="home_halloween_text">The grove has changed. Discover a spooky new atmosphere, seasonal decorations, special tasks, seasonal mini-games, and the story of the Raven King.</p>
-            <div class="home-halloween-cta">
-                <a class="ui-button ui-button--primary play-cta" href="https://play.google.com/store/apps/details?id=comPointsGameForge.FarFarForest" target="_blank" rel="noopener noreferrer" aria-label="Play Lumen Grove on Google Play" data-i18n-aria-label="play_cta_aria_label" data-analytics-location="seasonal">
-                    <img class="play-cta__icon" src="images/google-play-icon.svg" width="24" height="24" alt="" aria-hidden="true" decoding="async">
-                    <span class="play-cta__copy"><span class="play-cta__label" data-i18n="play_cta_label">Play</span><span class="play-cta__store" data-i18n="play_cta_store">Google Play</span></span>
-                </a>
-                <a class="home-teaser-more" href="news_7.html" data-locale-page="news_7.html" data-i18n="home_halloween_more">Explore the Halloween Event →</a>
-            </div>
-            <p class="home-platform-status" data-i18n="home_ios_planned">An iOS version of Lumen Grove is planned.</p>
-        </div>
-        <img src="images/blog/images-halloween-h2-87337033-800.webp" srcset="images/blog/images-halloween-h2-87337033-480.webp 480w, images/blog/images-halloween-h2-87337033-800.webp 800w, images/blog/images-halloween-h2-87337033-1200.webp 1200w" sizes="(max-width: 767px) calc(100vw - 80px), 480px" width="3120" height="1440" alt="" loading="lazy" decoding="async">
-    </section>
-
 
     <!-- ===== What is Lumen Grove? ===== -->
     <section class="home-section">

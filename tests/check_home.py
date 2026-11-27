@@ -31,7 +31,7 @@ for path in paths:
     for node in nodes:
         if node.tag == "script" and node.attrs.get("type") == "application/ld+json":
             json.loads(node.text())
-        for attr in ("href", "src", "poster", "data-src"):
+        for attr in ("href", "src", "poster", "data-src", "data-halloween-src", "data-halloween-poster"):
             href = node.attrs.get(attr, "")
             url = urlsplit(href)
             if not href or url.scheme or url.netloc:
@@ -48,10 +48,14 @@ for path in paths:
 home = trees["index.html"]
 nodes = list(home.walk())
 main = home.find("main")
-check(next(n for n in main.children if n.tag == "section").attrs.get("id") == "halloween", "Halloween must lead main content after screenshots")
+check(not any(n.attrs.get("id") == "halloween" or n.has_class("home-halloween") for n in nodes),
+      "finished Halloween spotlight must be removed from the homepage")
 check(not any(n.has_class("home-roadmap") for n in nodes), "developer roadmap must be removed")
 check(sum(n.has_class("home-feature") for n in nodes) == 6, "six player-facing features required")
 hero = home.find("header", "home-hero")
+check(hero.attrs.get("data-hero-event") == "auto" and hero.attrs.get("data-halloween-start") == "10-10" and
+      hero.attrs.get("data-halloween-end") == "11-01" and hero.attrs.get("data-event-timezone") == "Europe/Kyiv",
+      "hero must use the annual October 10–31 Halloween period in Kyiv time")
 hero_links = [n for n in hero.walk() if n.tag == "a" and n.has_class("ui-button") and
               (n.has_class("play-cta") or n.attrs.get("href") == "#gameplay")]
 check(len(hero_links) == 2 and "play.google.com/store/apps/details" in hero_links[0].attrs["href"] and hero_links[1].attrs["href"] == "#gameplay", "hero must lead to install and gameplay")
