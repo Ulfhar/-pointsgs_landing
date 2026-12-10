@@ -16,7 +16,7 @@ import build_blog
 import build_partners
 import sync_analytics
 from html_tree import Node, parse, set_text
-from seo_data import ROOT, SITE, SOCIAL_IMAGE, fragment, game, organization, person, website, jsonld
+from seo_data import ROOT, SITE, STORE, SOCIAL_IMAGE, fragment, game, organization, person, website, jsonld
 
 
 def write(path, source):
@@ -53,6 +53,15 @@ def home(language):
                     'CANONICAL': canonical, 'OG_LOCALE': 'uk_UA' if language == 'uk' else 'en_US',
                     'SCHEMA': jsonld(graph)}
     source = (ROOT / 'templates/home.html').read_text(encoding='utf-8')
+    reviews = json.loads((ROOT / 'data/home-reviews.json').read_text(encoding='utf-8'))
+    replacements['REVIEWS'] = '\n'.join(
+        '<a class="home-review swiper-slide" href="' + escape(STORE, quote=True) + '" '
+        'target="_blank" rel="noopener noreferrer" data-analytics-location="reviews">'
+        '<div class="home-review-stars" role="img" aria-label="' + str(review['rating']) + ' / 5">'
+        '<span aria-hidden="true">' + '★' * review['rating'] + '</span></div>'
+        '<blockquote lang="en"><p>“' + escape(review['text']) + '”</p></blockquote>'
+        '<span class="home-review-author">' + escape(review['author']) + '</span></a>'
+        for review in reviews['reviews'])
     for key, value in replacements.items():
         source = source.replace('{{' + key + '}}', value)
     tree = parse(source)

@@ -29,6 +29,7 @@
 
     <link rel="stylesheet" href="LandingPage.css?v=ca08e75c354a" />
     <link rel="stylesheet" href="css/header.css?v=22c998810c3e" />
+    <link rel="stylesheet" href="css/home-reviews.css" />
     <link href="https://fonts.googleapis.com/css2?family=Lusitana&family=Roboto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
     <!-- Swiper CSS for the home screenshots slider. -->
@@ -1129,6 +1130,19 @@
         </div>
     </section>
 
+    <!-- ===== Player reviews ===== -->
+    <section id="reviews" class="home-section home-reviews" aria-labelledby="home-reviews-title">
+        <div class="home-section-header">
+            <span class="home-section-kicker" data-i18n="home_reviews_kicker">Google Play · Player reviews</span>
+            <h2 id="home-reviews-title" class="home-section-title" data-i18n="home_reviews_title">A little forest. A lot of love.</h2>
+        </div>
+        <div class="home-reviews-viewport swiper">
+            <div class="swiper-wrapper">
+                {{REVIEWS}}
+            </div>
+        </div>
+    </section>
+
     <!-- ===== Latest Blog + Lore teaser ===== -->
     <section class="home-section">
         <div class="home-section-header" data-aos="fade-up">
@@ -1296,6 +1310,7 @@
 </script>
 
 <!-- AOS scroll-reveal init. -->
+<script src="js/home-reviews.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>
     if (window.AOS) AOS.init({

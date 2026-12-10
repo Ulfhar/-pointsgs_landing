@@ -9,6 +9,8 @@ pages retain their sitemap dates. Analytics and shared asset versions are synchr
 
 Edit the homepage in `templates/home.html`, Ukrainian strings in `js/locales/ua.json`,
 and shared identities in `tools/seo_data.py`. `index.html` and `uk/index.html` are generated.
+Homepage review excerpts live in `data/home-reviews.json`. They are curated English
+translations from Google Play Brazil, refreshed manually; keep names, scores and dates accurate.
 Shared header/footer fragments have `noindex` for their own URLs; builders remove
 that directive before embedding them. Do not restore runtime `fetch()` for navigation.
 

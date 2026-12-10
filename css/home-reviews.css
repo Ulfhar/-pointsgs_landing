@@ -1,0 +1,49 @@
+/* Static, swipeable cards also work before Swiper loads or without JavaScript. */
+.home-section.home-reviews { margin: 32px 0; }
+.home-reviews .home-section-header { margin-bottom: 14px; }
+.home-reviews .home-reviews-viewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0;
+}
+.home-reviews .swiper-wrapper { display: flex; align-items: stretch; }
+.home-reviews .home-review {
+    display: grid;
+    grid-template-rows: 24px minmax(0, 1fr) 20px;
+    justify-items: center;
+    gap: 6px;
+    height: 148px;
+    text-align: center;
+}
+.home-review {
+    box-sizing: border-box;
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    margin: 0 16px 0 0;
+    padding: 14px 18px;
+    scroll-snap-align: start;
+    background: linear-gradient(145deg, #163247, #102438);
+    border: 1px solid #78c6bb30;
+    border-radius: 12px;
+    color: #f0f7fa;
+    text-decoration: none;
+}
+.home-reviews .home-review:hover { color: #f0f7fa; border-color: #78c6bb88; }
+.home-reviews .home-review:focus-visible { outline: 2px solid #8bddd4; outline-offset: -3px; }
+.home-review-stars { color: #f3d37e; letter-spacing: 0.12em; font-size: 24px; line-height: 1; }
+.home-review blockquote {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    font: 600 22px/1.25 'Roboto Serif', serif;
+}
+.home-review blockquote p { margin: 0; }
+.home-review-author { color: #c1d4de; font: 15px/20px Arial, sans-serif; }
+.home-reviews .swiper-initialized { overflow: hidden; scroll-snap-type: none; }
+.home-reviews .swiper-initialized .home-review { scroll-snap-align: none; margin-right: 0; }
+@media (min-width: 600px) { .home-review { width: calc((100% - 16px) / 2); } }
+@media (min-width: 960px) { .home-review { width: calc((100% - 32px) / 3); } }
+@media (prefers-reduced-motion: reduce) { .home-reviews .swiper-wrapper { transition-duration: 0ms !important; } }
