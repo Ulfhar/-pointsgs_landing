@@ -16,7 +16,7 @@ def check(condition, message):
 
 
 stale = re.compile(r"early[ -]access|puzzle[ -]platformer|fairy[ -]tale puzzle|ранн\w* доступ|пазл[ -]платформ|LiveOps|invest in the", re.I)
-paths = [ROOT / name for name in ("index.html", "about.html", "uk/about.html", "pillar_1.html", "uk/pillar_1.html")]
+paths = [ROOT / name for name in ("index.html", "uk/index.html", "about.html", "uk/about.html", "pillar_1.html", "uk/pillar_1.html")]
 trees = {}
 for path in paths:
     source = path.read_text(encoding="utf-8")
@@ -46,6 +46,13 @@ for path in paths:
                 check(unquote(url.fragment) in ids, f"{path}: missing anchor {href}")
 
 home = trees["index.html"]
+for name, prefix, badge, kind in (("index.html", "/", "New", "DevLog #8"),
+                                 ("uk/index.html", "/uk/", "Нове", "Щоденник розробки #8")):
+    teaser = trees[name].find("a", "home-teaser")
+    check(teaser.attrs.get("href") == prefix + "lumen-grove-winter-event.html",
+          f"{name}: latest teaser must open the localized winter DevLog")
+    labels = [node.text().strip() for node in teaser.walk() if node.has_class("home-teaser-badge")]
+    check(labels == [badge, kind], f"{name}: latest DevLog needs the localized New badge and issue number")
 nodes = list(home.walk())
 main = home.find("main")
 check(not any(n.attrs.get("id") == "halloween" or n.has_class("home-halloween") for n in nodes),

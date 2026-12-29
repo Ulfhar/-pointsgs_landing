@@ -97,5 +97,9 @@
   "home_partnerships": "Partnerships — publishing and growth opportunities →",
   "home_contact_topic": "Topic",
   "home_contact_topic_general": "General inquiry",
-  "home_contact_topic_partnership": "Partnerships / pitch deck request"
+  "home_contact_topic_partnership": "Partnerships / pitch deck request",
+  "home_devlog8_meta": "<span class=\"home-teaser-badge\">New</span> <span class=\"home-teaser-badge\">DevLog #8</span> <time datetime=\"2026-12\">December 2026</time>",
+  "home_devlog8_title": "This Christmas Didn’t Go to Plan. Here’s Why",
+  "home_devlog8_text": "Meet the grove’s new residents, customize their looks, restore their homes, and discover the Wizard’s Tower. A look back at Lumen Grove’s winter update.",
+  "home_devlog8_more": "Read DevLog #8 →"
 }

@@ -380,5 +380,9 @@
   "home_faq_q5": "Які мови підтримує гра?",
   "home_faq_a5": "Lumen Grove підтримує англійську та українську мови.",
   "home_reviews_kicker": "Google Play · Відгуки гравців",
-  "home_reviews_title": "Маленький ліс. Багато любові."
+  "home_reviews_title": "Маленький ліс. Багато любові.",
+  "home_devlog8_meta": "<span class=\"home-teaser-badge\">Нове</span> <span class=\"home-teaser-badge\">Щоденник розробки #8</span> <time datetime=\"2026-12\">Грудень 2026</time>",
+  "home_devlog8_title": "Цього Різдва все пішло не за планом. І ось чому",
+  "home_devlog8_text": "Казкові мешканці та їхня кастомізація, відновлення будиночків і Вежа Чарівника. Розповідаю, що з’явилося в зимовому оновленні Lumen Grove.",
+  "home_devlog8_more": "Читати щоденник розробки #8 →"
 }

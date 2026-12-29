@@ -76,7 +76,7 @@ Both final cropped videos were independently probed and fully decoded without er
 
 ## Press Kit gameplay download
 
-`press-gameplay.mp4` contains the full recording, including its audio, for press and creator downloads. It is also included in `downloads/Lumen-Grove-Press-Media.zip` alongside the 17 original Press Kit images.
+`press-gameplay.mp4` contains the full recording, including its audio, for press and creator downloads. It is also included in `downloads/Lumen-Grove-Press-Media.zip` alongside the 23 original Press Kit images.
 
 | Asset | Format | Dimensions | Duration / frame rate | Size |
 | --- | --- | --- | --- | --- |
@@ -86,6 +86,8 @@ This version preserves the recording's full 13:6 frame without cropping or short
 
 Video uses two-pass `libx264` with the `slow` preset, an average bitrate of `900k`, a maximum bitrate of `1200k`, a `2400k` buffer, and YUV420p. Audio uses AAC at `96k`, preserving the source's channels and 44.1 kHz sample rate. The MP4 uses `+faststart`. Two-pass encoding controls the total download size while allocating more detail to complex frames.
 
-The complete media archive is 48,999,121 bytes (49.0 MB), below 50 MB, and retains all 17 original images, the full gameplay recording, and its sound. The rebuilt MP4's duration and streams were verified, its `moov` atom precedes `mdat`, and both video and audio were fully decoded without errors. The archive passed CRC checks and all 18 media files match their source files. Visual comparisons at 5, 46, 90, and 126 seconds confirmed readable UI and lore text; fine water and foliage textures soften slightly with the smaller file.
+Before the winter update, the complete media archive was 48,999,121 bytes (49.0 MB), below 50 MB, and retained all 17 original images, the full gameplay recording, and its sound. The rebuilt MP4's duration and streams were verified, its `moov` atom precedes `mdat`, and both video and audio were fully decoded without errors. The archive passed CRC checks and all 18 media files match their source files. Visual comparisons at 5, 46, 90, and 126 seconds confirmed readable UI and lore text; fine water and foliage textures soften slightly with the smaller file.
 
 After subsequent rebuilds, repeat the size, duration, stream, faststart, complete decode, archive integrity, and visual checks before publishing.
+
+The winter update adds six original PNG screenshots to both press archives: the winter grove, residents, character customization, forest homes, the Wizard’s Tower, and gingerbread decorations. The complete media archive now contains 23 images and 1 gameplay video (64.0 MB). Archive CRCs, all existing media bytes, and all six new source images were verified after rebuilding.
