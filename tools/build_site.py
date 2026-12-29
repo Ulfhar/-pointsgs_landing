@@ -79,7 +79,7 @@ def home(language):
                 if node.attrs.get(key_attr):
                     node.attrs[attr] = strings[node.attrs[key_attr]]
             if node.tag == 'iframe':
-                node.attrs['title'] = 'Lumen Grove — відео ігрового процесу'
+                node.attrs['title'] = 'Lumen Grove — зимове відео'
             labels = {'Next screenshot': 'Наступний скриншот', 'Previous screenshot': 'Попередній скриншот'}
             if node.attrs.get('aria-label') in labels:
                 node.attrs['aria-label'] = labels[node.attrs['aria-label']]
