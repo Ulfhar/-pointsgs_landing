@@ -45,7 +45,7 @@ def prominent_store_links(tree):
 required = {"index.html", "about.html", "uk/about.html", "press-kit.html", "news_4.html", "partners/index.html"}
 manifest = json.loads((ROOT / "blog/posts.json").read_text(encoding="utf-8"))
 for post in manifest["posts"]:
-    if post["slug"] in {"news_5", "news_6", "news_7", "news_9", "lore_1", "pillar_1"}:
+    if post["slug"] in {"news_5", "news_6", "news_7", "news_9", "lore_1", "pillar_1", "lumen-grove-winter-event"}:
         for language in post.get("languages", ["en", "uk"]):
             slug = post.get("url_slugs", {}).get(language, post["slug"])
             required.add(("uk/" if language == "uk" else "") + slug + ".html")
@@ -62,6 +62,10 @@ for page in sorted([*ROOT.glob("*.html"), *(ROOT / "uk").glob("*.html"), ROOT / 
     nodes = list(tree.walk())
     language = tree.find("html").attrs.get("lang")
     label = "Грати" if language == "uk" else "Play"
+    if relative == "uk/lumen-grove-winter-event.html":
+        label = "Грати Lumen Grove"
+    elif relative == "lumen-grove-winter-event.html":
+        label = "Play Lumen Grove"
     aria_label = "Грати в Lumen Grove у Google Play" if language == "uk" else "Play Lumen Grove on Google Play"
     stylesheet = (ROOT / "css/buttons.css").resolve()
     matches = [node for node in nodes if node.tag == "link" and

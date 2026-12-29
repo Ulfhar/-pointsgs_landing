@@ -2,6 +2,41 @@
   "site_url": "https://points.gs",
   "posts": [
     {
+      "slug": "lumen-grove-winter-event",
+      "date": "2026-12",
+      "languages": [
+        "en",
+        "uk"
+      ],
+      "author": "bogdan",
+      "long_read": true,
+      "cover": "images/winter-event/winter-cover.png",
+      "cover_alt": {
+        "uk": "Зимовий Lumen Grove: казкові мешканці, святкові ятки та чарівний дуб у місячному світлі",
+        "en": "Lumen Grove residents beside the glowing Enchanted Oak, a gingerbread house, and a festive market stall"
+      },
+      "title": {
+        "uk": "Цього Різдва все пішло не за планом. І ось чому",
+        "en": "This Christmas Didn’t Go to Plan. Here’s Why"
+      },
+      "seo_title": {
+        "uk": "Різдво у Lumen Grove: мешканці, Вежа Чарівника й зимовий івент",
+        "en": "Christmas in Lumen Grove: Residents, Magic and a Winter Event"
+      },
+      "description": {
+        "uk": "Підсумки зимового івенту Lumen Grove: казкові мешканці та їхня кастомізація, відновлення будиночків, Вежа Чарівника, нові історії й святкові декорації.",
+        "en": "Looking back at Lumen Grove’s winter event: customizable residents, restored homes, the Wizard’s Tower, new stories, a battle pass and festive decorations."
+      },
+      "summary": {
+        "uk": "Замість запланованих мініігор — мешканці, затишні домівки й ціла вежа магії. Розповідаю, чим запам’ятається цей зимовий сезон у Lumen Grove.",
+        "en": "Instead of the planned minigames: new residents, cozy homes, and a whole tower of magic. Here’s what this winter season brought to Lumen Grove."
+      },
+      "kind": {
+        "uk": "Щоденник розробки",
+        "en": "Development Diary"
+      }
+    },
+    {
       "slug": "news_9",
       "url_slugs": {"en": "ukrainian-game-development-meridian93-history", "uk": "istoriia-ukrainskoho-hejmdevu-meridian93"},
       "date": "2026-10-16",

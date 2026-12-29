@@ -107,10 +107,10 @@ def render_play_cta(anchor, language):
     anchor.attrs.pop("data-i18n", None)
     if anchor.attrs.get("target") == "_blank":
         anchor.attrs["rel"] = "noopener noreferrer"
-    label = "Грати" if language == "uk" else "Play"
+    label = anchor.attrs.pop("data-play-label", "Грати" if language == "uk" else "Play")
     anchor.children = parse(
         '<img class="play-cta__icon" src="images/google-play-icon.svg" width="24" height="24" alt="" aria-hidden="true">'
-        '<span class="play-cta__copy"><span class="play-cta__label">' + label + '</span>'
+        '<span class="play-cta__copy"><span class="play-cta__label">' + e(label) + '</span>'
         '<span class="play-cta__store">Google Play</span></span>').children
 
 

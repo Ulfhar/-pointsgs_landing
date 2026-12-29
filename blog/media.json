@@ -1813,5 +1813,814 @@
         "bytes": 23738
       }
     ]
+  },
+  "images/winter-event/battle-pass.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 1456383,
+    "src": "images/blog/images-winter-event-battle-pass-bd5e5bd9-800.webp",
+    "srcset": "images/blog/images-winter-event-battle-pass-bd5e5bd9-480.webp 480w, images/blog/images-winter-event-battle-pass-bd5e5bd9-800.webp 800w, images/blog/images-winter-event-battle-pass-bd5e5bd9-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-battle-pass-bd5e5bd9-full.webp",
+    "src_bytes": 39828,
+    "full_bytes": 117956,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-battle-pass-bd5e5bd9-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 19318
+      },
+      {
+        "src": "images/blog/images-winter-event-battle-pass-bd5e5bd9-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 39828
+      },
+      {
+        "src": "images/blog/images-winter-event-battle-pass-bd5e5bd9-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 66040
+      }
+    ]
+  },
+  "images/winter-event/character-name.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2560441,
+    "src": "images/blog/images-winter-event-character-name-775a1f70-800.webp",
+    "srcset": "images/blog/images-winter-event-character-name-775a1f70-480.webp 480w, images/blog/images-winter-event-character-name-775a1f70-800.webp 800w, images/blog/images-winter-event-character-name-775a1f70-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-character-name-775a1f70-full.webp",
+    "src_bytes": 55310,
+    "full_bytes": 159750,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-character-name-775a1f70-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 27418
+      },
+      {
+        "src": "images/blog/images-winter-event-character-name-775a1f70-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 55310
+      },
+      {
+        "src": "images/blog/images-winter-event-character-name-775a1f70-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 91794
+      }
+    ]
+  },
+  "images/winter-event/customization.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 769132,
+    "src": "images/blog/images-winter-event-customization-9737438f-800.webp",
+    "srcset": "images/blog/images-winter-event-customization-9737438f-480.webp 480w, images/blog/images-winter-event-customization-9737438f-800.webp 800w, images/blog/images-winter-event-customization-9737438f-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-customization-9737438f-full.webp",
+    "src_bytes": 32970,
+    "full_bytes": 86530,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-customization-9737438f-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 17090
+      },
+      {
+        "src": "images/blog/images-winter-event-customization-9737438f-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 32970
+      },
+      {
+        "src": "images/blog/images-winter-event-customization-9737438f-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 51074
+      }
+    ]
+  },
+  "images/winter-event/festive-oak.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2874455,
+    "src": "images/blog/images-winter-event-festive-oak-5be6cfe7-800.webp",
+    "srcset": "images/blog/images-winter-event-festive-oak-5be6cfe7-480.webp 480w, images/blog/images-winter-event-festive-oak-5be6cfe7-800.webp 800w, images/blog/images-winter-event-festive-oak-5be6cfe7-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-festive-oak-5be6cfe7-full.webp",
+    "src_bytes": 64188,
+    "full_bytes": 189700,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-festive-oak-5be6cfe7-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 30166
+      },
+      {
+        "src": "images/blog/images-winter-event-festive-oak-5be6cfe7-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 64188
+      },
+      {
+        "src": "images/blog/images-winter-event-festive-oak-5be6cfe7-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 106628
+      }
+    ]
+  },
+  "images/winter-event/gingerbread-houses.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2895869,
+    "src": "images/blog/images-winter-event-gingerbread-houses-84cb561e-800.webp",
+    "srcset": "images/blog/images-winter-event-gingerbread-houses-84cb561e-480.webp 480w, images/blog/images-winter-event-gingerbread-houses-84cb561e-800.webp 800w, images/blog/images-winter-event-gingerbread-houses-84cb561e-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-gingerbread-houses-84cb561e-full.webp",
+    "src_bytes": 67446,
+    "full_bytes": 191552,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-gingerbread-houses-84cb561e-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 32800
+      },
+      {
+        "src": "images/blog/images-winter-event-gingerbread-houses-84cb561e-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 67446
+      },
+      {
+        "src": "images/blog/images-winter-event-gingerbread-houses-84cb561e-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 111226
+      }
+    ]
+  },
+  "images/winter-event/home-close.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2323682,
+    "src": "images/blog/images-winter-event-home-close-55d278f9-800.webp",
+    "srcset": "images/blog/images-winter-event-home-close-55d278f9-480.webp 480w, images/blog/images-winter-event-home-close-55d278f9-800.webp 800w, images/blog/images-winter-event-home-close-55d278f9-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-home-close-55d278f9-full.webp",
+    "src_bytes": 50364,
+    "full_bytes": 145324,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-home-close-55d278f9-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 25316
+      },
+      {
+        "src": "images/blog/images-winter-event-home-close-55d278f9-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 50364
+      },
+      {
+        "src": "images/blog/images-winter-event-home-close-55d278f9-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 82328
+      }
+    ]
+  },
+  "images/winter-event/houses.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2541373,
+    "src": "images/blog/images-winter-event-houses-3cc90ecc-800.webp",
+    "srcset": "images/blog/images-winter-event-houses-3cc90ecc-480.webp 480w, images/blog/images-winter-event-houses-3cc90ecc-800.webp 800w, images/blog/images-winter-event-houses-3cc90ecc-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-houses-3cc90ecc-full.webp",
+    "src_bytes": 55616,
+    "full_bytes": 177222,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-houses-3cc90ecc-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 26204
+      },
+      {
+        "src": "images/blog/images-winter-event-houses-3cc90ecc-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 55616
+      },
+      {
+        "src": "images/blog/images-winter-event-houses-3cc90ecc-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 96544
+      }
+    ]
+  },
+  "images/winter-event/residents-close.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3079557,
+    "src": "images/blog/images-winter-event-residents-close-ba864a8c-800.webp",
+    "srcset": "images/blog/images-winter-event-residents-close-ba864a8c-480.webp 480w, images/blog/images-winter-event-residents-close-ba864a8c-800.webp 800w, images/blog/images-winter-event-residents-close-ba864a8c-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-residents-close-ba864a8c-full.webp",
+    "src_bytes": 70082,
+    "full_bytes": 203706,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-residents-close-ba864a8c-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 33840
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-close-ba864a8c-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 70082
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-close-ba864a8c-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 118982
+      }
+    ]
+  },
+  "images/winter-event/residents-group.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3196691,
+    "src": "images/blog/images-winter-event-residents-group-c3890c87-800.webp",
+    "srcset": "images/blog/images-winter-event-residents-group-c3890c87-480.webp 480w, images/blog/images-winter-event-residents-group-c3890c87-800.webp 800w, images/blog/images-winter-event-residents-group-c3890c87-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-residents-group-c3890c87-full.webp",
+    "src_bytes": 73486,
+    "full_bytes": 216166,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-residents-group-c3890c87-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 35776
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-group-c3890c87-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 73486
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-group-c3890c87-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 126428
+      }
+    ]
+  },
+  "images/winter-event/residents-path.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3255390,
+    "src": "images/blog/images-winter-event-residents-path-beda3f1a-800.webp",
+    "srcset": "images/blog/images-winter-event-residents-path-beda3f1a-480.webp 480w, images/blog/images-winter-event-residents-path-beda3f1a-800.webp 800w, images/blog/images-winter-event-residents-path-beda3f1a-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-residents-path-beda3f1a-full.webp",
+    "src_bytes": 72040,
+    "full_bytes": 244974,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-residents-path-beda3f1a-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 32392
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-path-beda3f1a-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 72040
+      },
+      {
+        "src": "images/blog/images-winter-event-residents-path-beda3f1a-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 129780
+      }
+    ]
+  },
+  "images/winter-event/winter-grove.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3428506,
+    "src": "images/blog/images-winter-event-winter-grove-e1658d77-800.webp",
+    "srcset": "images/blog/images-winter-event-winter-grove-e1658d77-480.webp 480w, images/blog/images-winter-event-winter-grove-e1658d77-800.webp 800w, images/blog/images-winter-event-winter-grove-e1658d77-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-winter-grove-e1658d77-full.webp",
+    "src_bytes": 73664,
+    "full_bytes": 258942,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-winter-grove-e1658d77-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 32818
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-grove-e1658d77-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 73664
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-grove-e1658d77-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 134084
+      }
+    ],
+    "ogsrc": "images/blog/images-winter-event-winter-grove-e1658d77-og.jpg",
+    "og_width": 1200,
+    "og_height": 554,
+    "og_bytes": 176592
+  },
+  "images/winter-event/winter-night.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3315797,
+    "src": "images/blog/images-winter-event-winter-night-dd52c5aa-800.webp",
+    "srcset": "images/blog/images-winter-event-winter-night-dd52c5aa-480.webp 480w, images/blog/images-winter-event-winter-night-dd52c5aa-800.webp 800w, images/blog/images-winter-event-winter-night-dd52c5aa-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-winter-night-dd52c5aa-full.webp",
+    "src_bytes": 73150,
+    "full_bytes": 250310,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-winter-night-dd52c5aa-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 33214
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-night-dd52c5aa-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 73150
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-night-dd52c5aa-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 133320
+      }
+    ]
+  },
+  "images/winter-event/winter-rewards.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3370162,
+    "src": "images/blog/images-winter-event-winter-rewards-f86304b6-800.webp",
+    "srcset": "images/blog/images-winter-event-winter-rewards-f86304b6-480.webp 480w, images/blog/images-winter-event-winter-rewards-f86304b6-800.webp 800w, images/blog/images-winter-event-winter-rewards-f86304b6-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-winter-rewards-f86304b6-full.webp",
+    "src_bytes": 77114,
+    "full_bytes": 256516,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-winter-rewards-f86304b6-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 34484
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-rewards-f86304b6-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 77114
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-rewards-f86304b6-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 137258
+      }
+    ]
+  },
+  "images/winter-event/wizard-shop.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 2180730,
+    "src": "images/blog/images-winter-event-wizard-shop-be143e6c-800.webp",
+    "srcset": "images/blog/images-winter-event-wizard-shop-be143e6c-480.webp 480w, images/blog/images-winter-event-wizard-shop-be143e6c-800.webp 800w, images/blog/images-winter-event-wizard-shop-be143e6c-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-wizard-shop-be143e6c-full.webp",
+    "src_bytes": 47874,
+    "full_bytes": 143934,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-wizard-shop-be143e6c-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 23176
+      },
+      {
+        "src": "images/blog/images-winter-event-wizard-shop-be143e6c-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 47874
+      },
+      {
+        "src": "images/blog/images-winter-event-wizard-shop-be143e6c-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 82868
+      }
+    ]
+  },
+  "images/winter-event/wizard-tower.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 1691081,
+    "src": "images/blog/images-winter-event-wizard-tower-7487610e-800.webp",
+    "srcset": "images/blog/images-winter-event-wizard-tower-7487610e-480.webp 480w, images/blog/images-winter-event-wizard-tower-7487610e-800.webp 800w, images/blog/images-winter-event-wizard-tower-7487610e-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-wizard-tower-7487610e-full.webp",
+    "src_bytes": 37004,
+    "full_bytes": 102544,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-wizard-tower-7487610e-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 18704
+      },
+      {
+        "src": "images/blog/images-winter-event-wizard-tower-7487610e-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 37004
+      },
+      {
+        "src": "images/blog/images-winter-event-wizard-tower-7487610e-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 58958
+      }
+    ]
+  },
+  "images/winter-event/process/character-rig.jpg": {
+    "width": 1912,
+    "height": 882,
+    "original_bytes": 247440,
+    "src": "images/blog/images-winter-event-process-character-rig-40811056-800.webp",
+    "srcset": "images/blog/images-winter-event-process-character-rig-40811056-480.webp 480w, images/blog/images-winter-event-process-character-rig-40811056-800.webp 800w, images/blog/images-winter-event-process-character-rig-40811056-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-character-rig-40811056-full.webp",
+    "src_bytes": 53236,
+    "full_bytes": 164628,
+    "full_width": 1912,
+    "full_height": 882,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-character-rig-40811056-480.webp",
+        "width": 480,
+        "height": 221,
+        "bytes": 25400
+      },
+      {
+        "src": "images/blog/images-winter-event-process-character-rig-40811056-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 53236
+      },
+      {
+        "src": "images/blog/images-winter-event-process-character-rig-40811056-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 89408
+      }
+    ]
+  },
+  "images/winter-event/process/gingerbread-color.jpg": {
+    "width": 710,
+    "height": 947,
+    "original_bytes": 137642,
+    "src": "images/blog/images-winter-event-process-gingerbread-color-667d9ee8-710.webp",
+    "srcset": "images/blog/images-winter-event-process-gingerbread-color-667d9ee8-480.webp 480w, images/blog/images-winter-event-process-gingerbread-color-667d9ee8-710.webp 710w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-gingerbread-color-667d9ee8-full.webp",
+    "src_bytes": 97636,
+    "full_bytes": 97636,
+    "full_width": 710,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-gingerbread-color-667d9ee8-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 49130
+      },
+      {
+        "src": "images/blog/images-winter-event-process-gingerbread-color-667d9ee8-710.webp",
+        "width": 710,
+        "height": 947,
+        "bytes": 97636
+      }
+    ]
+  },
+  "images/winter-event/process/gingerbread-pencil.jpg": {
+    "width": 710,
+    "height": 947,
+    "original_bytes": 129094,
+    "src": "images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-710.webp",
+    "srcset": "images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-480.webp 480w, images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-710.webp 710w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-full.webp",
+    "src_bytes": 105986,
+    "full_bytes": 105986,
+    "full_width": 710,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 46622
+      },
+      {
+        "src": "images/blog/images-winter-event-process-gingerbread-pencil-05f5272a-710.webp",
+        "width": 710,
+        "height": 947,
+        "bytes": 105986
+      }
+    ]
+  },
+  "images/winter-event/process/grove-editor.jpg": {
+    "width": 1919,
+    "height": 870,
+    "original_bytes": 192765,
+    "src": "images/blog/images-winter-event-process-grove-editor-cf11e009-800.webp",
+    "srcset": "images/blog/images-winter-event-process-grove-editor-cf11e009-480.webp 480w, images/blog/images-winter-event-process-grove-editor-cf11e009-800.webp 800w, images/blog/images-winter-event-process-grove-editor-cf11e009-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-grove-editor-cf11e009-full.webp",
+    "src_bytes": 33528,
+    "full_bytes": 138436,
+    "full_width": 1919,
+    "full_height": 870,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-grove-editor-cf11e009-480.webp",
+        "width": 480,
+        "height": 218,
+        "bytes": 15048
+      },
+      {
+        "src": "images/blog/images-winter-event-process-grove-editor-cf11e009-800.webp",
+        "width": 800,
+        "height": 363,
+        "bytes": 33528
+      },
+      {
+        "src": "images/blog/images-winter-event-process-grove-editor-cf11e009-1200.webp",
+        "width": 1200,
+        "height": 544,
+        "bytes": 63976
+      }
+    ]
+  },
+  "images/winter-event/process/house-sketches.jpg": {
+    "width": 710,
+    "height": 947,
+    "original_bytes": 143942,
+    "src": "images/blog/images-winter-event-process-house-sketches-d7519e9d-710.webp",
+    "srcset": "images/blog/images-winter-event-process-house-sketches-d7519e9d-480.webp 480w, images/blog/images-winter-event-process-house-sketches-d7519e9d-710.webp 710w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-house-sketches-d7519e9d-full.webp",
+    "src_bytes": 117130,
+    "full_bytes": 117130,
+    "full_width": 710,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-house-sketches-d7519e9d-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 49608
+      },
+      {
+        "src": "images/blog/images-winter-event-process-house-sketches-d7519e9d-710.webp",
+        "width": 710,
+        "height": 947,
+        "bytes": 117130
+      }
+    ]
+  },
+  "images/winter-event/process/resident-sketches.jpg": {
+    "width": 1299,
+    "height": 947,
+    "original_bytes": 179819,
+    "src": "images/blog/images-winter-event-process-resident-sketches-27051308-800.webp",
+    "srcset": "images/blog/images-winter-event-process-resident-sketches-27051308-480.webp 480w, images/blog/images-winter-event-process-resident-sketches-27051308-800.webp 800w, images/blog/images-winter-event-process-resident-sketches-27051308-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-resident-sketches-27051308-full.webp",
+    "src_bytes": 48932,
+    "full_bytes": 111432,
+    "full_width": 1299,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-resident-sketches-27051308-480.webp",
+        "width": 480,
+        "height": 350,
+        "bytes": 19174
+      },
+      {
+        "src": "images/blog/images-winter-event-process-resident-sketches-27051308-800.webp",
+        "width": 800,
+        "height": 583,
+        "bytes": 48932
+      },
+      {
+        "src": "images/blog/images-winter-event-process-resident-sketches-27051308-1200.webp",
+        "width": 1200,
+        "height": 875,
+        "bytes": 92972
+      }
+    ]
+  },
+  "images/winter-event/process/tower-sketch-to-game.jpg": {
+    "width": 1263,
+    "height": 947,
+    "original_bytes": 120375,
+    "src": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-800.webp",
+    "srcset": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-480.webp 480w, images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-800.webp 800w, images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-full.webp",
+    "src_bytes": 41990,
+    "full_bytes": 74708,
+    "full_width": 1263,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 22606
+      },
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 41990
+      },
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketch-to-game-76005aab-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 67172
+      }
+    ]
+  },
+  "images/winter-event/process/tower-sketches.jpg": {
+    "width": 1263,
+    "height": 947,
+    "original_bytes": 122514,
+    "src": "images/blog/images-winter-event-process-tower-sketches-af48f953-800.webp",
+    "srcset": "images/blog/images-winter-event-process-tower-sketches-af48f953-480.webp 480w, images/blog/images-winter-event-process-tower-sketches-af48f953-800.webp 800w, images/blog/images-winter-event-process-tower-sketches-af48f953-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-tower-sketches-af48f953-full.webp",
+    "src_bytes": 34020,
+    "full_bytes": 78466,
+    "full_width": 1263,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketches-af48f953-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 15886
+      },
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketches-af48f953-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 34020
+      },
+      {
+        "src": "images/blog/images-winter-event-process-tower-sketches-af48f953-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 64306
+      }
+    ]
+  },
+  "images/winter-event/process/winter-gnome.jpg": {
+    "width": 710,
+    "height": 947,
+    "original_bytes": 148341,
+    "src": "images/blog/images-winter-event-process-winter-gnome-3d8db4fb-710.webp",
+    "srcset": "images/blog/images-winter-event-process-winter-gnome-3d8db4fb-480.webp 480w, images/blog/images-winter-event-process-winter-gnome-3d8db4fb-710.webp 710w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-process-winter-gnome-3d8db4fb-full.webp",
+    "src_bytes": 116626,
+    "full_bytes": 116626,
+    "full_width": 710,
+    "full_height": 947,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-process-winter-gnome-3d8db4fb-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 52950
+      },
+      {
+        "src": "images/blog/images-winter-event-process-winter-gnome-3d8db4fb-710.webp",
+        "width": 710,
+        "height": 947,
+        "bytes": 116626
+      }
+    ]
+  },
+  "images/winter-event/winter-cover.png": {
+    "width": 3120,
+    "height": 1440,
+    "original_bytes": 3874952,
+    "src": "images/blog/images-winter-event-winter-cover-24e0e29a-800.webp",
+    "srcset": "images/blog/images-winter-event-winter-cover-24e0e29a-480.webp 480w, images/blog/images-winter-event-winter-cover-24e0e29a-800.webp 800w, images/blog/images-winter-event-winter-cover-24e0e29a-1200.webp 1200w",
+    "sizes": "(max-width: 767px) calc(100vw - 32px), 800px",
+    "fullsrc": "images/blog/images-winter-event-winter-cover-24e0e29a-full.webp",
+    "src_bytes": 56282,
+    "full_bytes": 171138,
+    "full_width": 1920,
+    "full_height": 886,
+    "variants": [
+      {
+        "src": "images/blog/images-winter-event-winter-cover-24e0e29a-480.webp",
+        "width": 480,
+        "height": 222,
+        "bytes": 26264
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-cover-24e0e29a-800.webp",
+        "width": 800,
+        "height": 369,
+        "bytes": 56282
+      },
+      {
+        "src": "images/blog/images-winter-event-winter-cover-24e0e29a-1200.webp",
+        "width": 1200,
+        "height": 554,
+        "bytes": 97140
+      }
+    ],
+    "ogsrc": "images/blog/images-winter-event-winter-cover-24e0e29a-og.jpg",
+    "og_width": 1200,
+    "og_height": 554,
+    "og_bytes": 138524
   }
 }
