@@ -1,0 +1,37 @@
+[
+  {
+    "original": "images/winter-event/winter-cover.png",
+    "alt": {
+      "en": "Lumen Grove residents beside the glowing Enchanted Oak, a gingerbread house, and a festive market stall",
+      "uk": "Мешканці Lumen Grove біля сяйливого Чарівного Дуба, пряникової хатинки та святкової ятки"
+    }
+  },
+  {
+    "original": "images/winter-event/residents-close.png",
+    "alt": {
+      "en": "Colorful forest residents in tunics and hats beside a cozy cottage and glowing lantern",
+      "uk": "Лісові мешканці в яскравих туніках і капелюхах біля затишної хатинки та сяйливого ліхтаря"
+    }
+  },
+  {
+    "original": "images/winter-event/houses.png",
+    "alt": {
+      "en": "Cozy forest homes with snowy roofs and warm windows beside the Wizard’s Tower",
+      "uk": "Затишні лісові будиночки із засніженими дахами й теплими вікнами біля Вежі Чарівника"
+    }
+  },
+  {
+    "original": "images/winter-event/wizard-tower.png",
+    "alt": {
+      "en": "The Wizard’s Tower with a purple roof, flowering vines, and a moon-and-stars banner",
+      "uk": "Вежа Чарівника зі сливовим дахом, квітучими ліанами та стягом із місяцем і зорями"
+    }
+  },
+  {
+    "original": "images/winter-event/gingerbread-houses.png",
+    "alt": {
+      "en": "Gingerbread cottages with icing roofs and glowing windows among magical forest trees",
+      "uk": "Пряникові хатинки з дахами з глазурі та сяйливими вікнами поміж чарівних лісових дерев"
+    }
+  }
+]

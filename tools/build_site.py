@@ -108,8 +108,9 @@ def home(language):
                     sizes='(max-width: 767px) calc(100vw - 40px), (max-width: 1200px) 80vw, 960px',
                     width=str(shot['width']), height=str(shot['height']), decoding='async')
                 number = screenshots.index(shot) + 1
-                node.attrs['alt'] = (f'Lumen Grove — скриншот лісової ферми {number}' if language == 'uk'
-                                     else f'Lumen Grove forest farming gameplay screenshot {number}')
+                node.attrs['alt'] = shot.get('alt', {}).get(language) or (
+                    f'Lumen Grove — скриншот лісової ферми {number}' if language == 'uk'
+                    else f'Lumen Grove forest farming gameplay screenshot {number}')
     version_assets(tree)
     return tree.html()
 

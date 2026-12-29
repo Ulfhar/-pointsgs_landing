@@ -46,6 +46,13 @@ for path in paths:
                 check(unquote(url.fragment) in ids, f"{path}: missing anchor {href}")
 
 home = trees["index.html"]
+for name in ("index.html", "uk/index.html"):
+    gallery = trees[name].find("section", "home-showcase")
+    images = [node for node in gallery.walk() if node.tag == "img"]
+    check(4 <= len(images) <= 5, f"{name}: gallery must contain four or five selected screenshots")
+    check(len({node.attrs["src"] for node in images}) == len(images), f"{name}: avoid duplicate gallery images")
+    check(all(node.attrs.get("srcset") and node.attrs.get("alt") for node in images),
+          f"{name}: gallery images need responsive variants and descriptive labels")
 for name, prefix, badge, kind in (("index.html", "/", "New", "DevLog #8"),
                                  ("uk/index.html", "/uk/", "Нове", "Щоденник розробки #8")):
     teaser = trees[name].find("a", "home-teaser")

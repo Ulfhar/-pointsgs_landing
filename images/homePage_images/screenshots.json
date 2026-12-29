@@ -1,163 +1,156 @@
 [
   {
-    "original": "images/homePage_images/0aa.png",
+    "original": "images/winter-event/winter-cover.png",
+    "alt": {
+      "en": "Lumen Grove residents beside the glowing Enchanted Oak, a gingerbread house, and a festive market stall",
+      "uk": "\u041c\u0435\u0448\u043a\u0430\u043d\u0446\u0456 Lumen Grove \u0431\u0456\u043b\u044f \u0441\u044f\u0439\u043b\u0438\u0432\u043e\u0433\u043e \u0427\u0430\u0440\u0456\u0432\u043d\u043e\u0433\u043e \u0414\u0443\u0431\u0430, \u043f\u0440\u044f\u043d\u0438\u043a\u043e\u0432\u043e\u0457 \u0445\u0430\u0442\u0438\u043d\u043a\u0438 \u0442\u0430 \u0441\u0432\u044f\u0442\u043a\u043e\u0432\u043e\u0457 \u044f\u0442\u043a\u0438"
+    },
     "width": 3120,
     "height": 1440,
     "variants": [
       {
-        "src": "images/homePage_images/screenshot-1-480.webp",
+        "src": "images/homePage_images/gallery-winter-cover-480.webp",
         "width": 480,
-        "bytes": 9474
+        "bytes": 22178
       },
       {
-        "src": "images/homePage_images/screenshot-1-800.webp",
+        "src": "images/homePage_images/gallery-winter-cover-800.webp",
         "width": 800,
-        "bytes": 19560
+        "bytes": 46454
       },
       {
-        "src": "images/homePage_images/screenshot-1-1200.webp",
+        "src": "images/homePage_images/gallery-winter-cover-1200.webp",
         "width": 1200,
-        "bytes": 34080
+        "bytes": 78168
       },
       {
-        "src": "images/homePage_images/screenshot-1-1600.webp",
+        "src": "images/homePage_images/gallery-winter-cover-1600.webp",
         "width": 1600,
-        "bytes": 49782
+        "bytes": 110404
       }
     ]
   },
   {
-    "original": "images/homePage_images/1aa.png",
+    "original": "images/winter-event/residents-close.png",
+    "alt": {
+      "en": "Colorful forest residents in tunics and hats beside a cozy cottage and glowing lantern",
+      "uk": "\u041b\u0456\u0441\u043e\u0432\u0456 \u043c\u0435\u0448\u043a\u0430\u043d\u0446\u0456 \u0432 \u044f\u0441\u043a\u0440\u0430\u0432\u0438\u0445 \u0442\u0443\u043d\u0456\u043a\u0430\u0445 \u0456 \u043a\u0430\u043f\u0435\u043b\u044e\u0445\u0430\u0445 \u0431\u0456\u043b\u044f \u0437\u0430\u0442\u0438\u0448\u043d\u043e\u0457 \u0445\u0430\u0442\u0438\u043d\u043a\u0438 \u0442\u0430 \u0441\u044f\u0439\u043b\u0438\u0432\u043e\u0433\u043e \u043b\u0456\u0445\u0442\u0430\u0440\u044f"
+    },
     "width": 3120,
     "height": 1440,
     "variants": [
       {
-        "src": "images/homePage_images/screenshot-2-480.webp",
+        "src": "images/homePage_images/gallery-residents-close-480.webp",
         "width": 480,
-        "bytes": 7398
+        "bytes": 28490
       },
       {
-        "src": "images/homePage_images/screenshot-2-800.webp",
+        "src": "images/homePage_images/gallery-residents-close-800.webp",
         "width": 800,
-        "bytes": 14590
+        "bytes": 58382
       },
       {
-        "src": "images/homePage_images/screenshot-2-1200.webp",
+        "src": "images/homePage_images/gallery-residents-close-1200.webp",
         "width": 1200,
-        "bytes": 23896
+        "bytes": 97026
       },
       {
-        "src": "images/homePage_images/screenshot-2-1600.webp",
+        "src": "images/homePage_images/gallery-residents-close-1600.webp",
         "width": 1600,
-        "bytes": 32682
+        "bytes": 132420
       }
     ]
   },
   {
-    "original": "images/homePage_images/2aa.png",
+    "original": "images/winter-event/houses.png",
+    "alt": {
+      "en": "Cozy forest homes with snowy roofs and warm windows beside the Wizard\u2019s Tower",
+      "uk": "\u0417\u0430\u0442\u0438\u0448\u043d\u0456 \u043b\u0456\u0441\u043e\u0432\u0456 \u0431\u0443\u0434\u0438\u043d\u043e\u0447\u043a\u0438 \u0456\u0437 \u0437\u0430\u0441\u043d\u0456\u0436\u0435\u043d\u0438\u043c\u0438 \u0434\u0430\u0445\u0430\u043c\u0438 \u0439 \u0442\u0435\u043f\u043b\u0438\u043c\u0438 \u0432\u0456\u043a\u043d\u0430\u043c\u0438 \u0431\u0456\u043b\u044f \u0412\u0435\u0436\u0456 \u0427\u0430\u0440\u0456\u0432\u043d\u0438\u043a\u0430"
+    },
     "width": 3120,
     "height": 1440,
     "variants": [
       {
-        "src": "images/homePage_images/screenshot-3-480.webp",
+        "src": "images/homePage_images/gallery-houses-480.webp",
         "width": 480,
-        "bytes": 15954
+        "bytes": 21688
       },
       {
-        "src": "images/homePage_images/screenshot-3-800.webp",
+        "src": "images/homePage_images/gallery-houses-800.webp",
         "width": 800,
-        "bytes": 36902
+        "bytes": 45858
       },
       {
-        "src": "images/homePage_images/screenshot-3-1200.webp",
+        "src": "images/homePage_images/gallery-houses-1200.webp",
         "width": 1200,
-        "bytes": 68784
+        "bytes": 79338
       },
       {
-        "src": "images/homePage_images/screenshot-3-1600.webp",
+        "src": "images/homePage_images/gallery-houses-1600.webp",
         "width": 1600,
-        "bytes": 102438
+        "bytes": 113866
       }
     ]
   },
   {
-    "original": "images/homePage_images/3aa.png",
+    "original": "images/winter-event/wizard-tower.png",
+    "alt": {
+      "en": "The Wizard\u2019s Tower with a purple roof, flowering vines, and a moon-and-stars banner",
+      "uk": "\u0412\u0435\u0436\u0430 \u0427\u0430\u0440\u0456\u0432\u043d\u0438\u043a\u0430 \u0437\u0456 \u0441\u043b\u0438\u0432\u043e\u0432\u0438\u043c \u0434\u0430\u0445\u043e\u043c, \u043a\u0432\u0456\u0442\u0443\u0447\u0438\u043c\u0438 \u043b\u0456\u0430\u043d\u0430\u043c\u0438 \u0442\u0430 \u0441\u0442\u044f\u0433\u043e\u043c \u0456\u0437 \u043c\u0456\u0441\u044f\u0446\u0435\u043c \u0456 \u0437\u043e\u0440\u044f\u043c\u0438"
+    },
     "width": 3120,
     "height": 1440,
     "variants": [
       {
-        "src": "images/homePage_images/screenshot-4-480.webp",
+        "src": "images/homePage_images/gallery-wizard-tower-480.webp",
         "width": 480,
-        "bytes": 13368
+        "bytes": 15370
       },
       {
-        "src": "images/homePage_images/screenshot-4-800.webp",
+        "src": "images/homePage_images/gallery-wizard-tower-800.webp",
         "width": 800,
-        "bytes": 28046
+        "bytes": 30156
       },
       {
-        "src": "images/homePage_images/screenshot-4-1200.webp",
+        "src": "images/homePage_images/gallery-wizard-tower-1200.webp",
         "width": 1200,
-        "bytes": 48958
+        "bytes": 48468
       },
       {
-        "src": "images/homePage_images/screenshot-4-1600.webp",
+        "src": "images/homePage_images/gallery-wizard-tower-1600.webp",
         "width": 1600,
-        "bytes": 70718
+        "bytes": 67244
       }
     ]
   },
   {
-    "original": "images/homePage_images/4aa.png",
+    "original": "images/winter-event/gingerbread-houses.png",
+    "alt": {
+      "en": "Gingerbread cottages with icing roofs and glowing windows among magical forest trees",
+      "uk": "\u041f\u0440\u044f\u043d\u0438\u043a\u043e\u0432\u0456 \u0445\u0430\u0442\u0438\u043d\u043a\u0438 \u0437 \u0434\u0430\u0445\u0430\u043c\u0438 \u0437 \u0433\u043b\u0430\u0437\u0443\u0440\u0456 \u0442\u0430 \u0441\u044f\u0439\u043b\u0438\u0432\u0438\u043c\u0438 \u0432\u0456\u043a\u043d\u0430\u043c\u0438 \u043f\u043e\u043c\u0456\u0436 \u0447\u0430\u0440\u0456\u0432\u043d\u0438\u0445 \u043b\u0456\u0441\u043e\u0432\u0438\u0445 \u0434\u0435\u0440\u0435\u0432"
+    },
     "width": 3120,
     "height": 1440,
     "variants": [
       {
-        "src": "images/homePage_images/screenshot-5-480.webp",
+        "src": "images/homePage_images/gallery-gingerbread-houses-480.webp",
         "width": 480,
-        "bytes": 23380
+        "bytes": 27614
       },
       {
-        "src": "images/homePage_images/screenshot-5-800.webp",
+        "src": "images/homePage_images/gallery-gingerbread-houses-800.webp",
         "width": 800,
-        "bytes": 52706
+        "bytes": 55694
       },
       {
-        "src": "images/homePage_images/screenshot-5-1200.webp",
+        "src": "images/homePage_images/gallery-gingerbread-houses-1200.webp",
         "width": 1200,
-        "bytes": 95896
+        "bytes": 91894
       },
       {
-        "src": "images/homePage_images/screenshot-5-1600.webp",
+        "src": "images/homePage_images/gallery-gingerbread-houses-1600.webp",
         "width": 1600,
-        "bytes": 142752
-      }
-    ]
-  },
-  {
-    "original": "images/homePage_images/5aa.png",
-    "width": 3120,
-    "height": 1440,
-    "variants": [
-      {
-        "src": "images/homePage_images/screenshot-6-480.webp",
-        "width": 480,
-        "bytes": 22452
-      },
-      {
-        "src": "images/homePage_images/screenshot-6-800.webp",
-        "width": 800,
-        "bytes": 49550
-      },
-      {
-        "src": "images/homePage_images/screenshot-6-1200.webp",
-        "width": 1200,
-        "bytes": 86680
-      },
-      {
-        "src": "images/homePage_images/screenshot-6-1600.webp",
-        "width": 1600,
-        "bytes": 125482
+        "bytes": 126402
       }
     ]
   }

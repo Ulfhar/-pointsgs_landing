@@ -76,7 +76,8 @@ for entry in manifest:
         check((ROOT / variant['src']).stat().st_size == variant['bytes'], 'Stale screenshot manifest')
         if variant['width'] == 1200:
             total += variant['bytes']
-check(len(manifest) == 6 and total < 1_000_000, 'Screenshot payload exceeds 1 MB at 1200px')
+check(4 <= len(manifest) <= 5, 'Homepage gallery must contain four or five selected screenshots')
+check(total < 1_000_000, 'Screenshot payload exceeds 1 MB at 1200px')
 for name in ('header.html', 'footer.html', 'BB_index.html', 'terms.html', '404.html'):
     check(any(n.tag == 'meta' and n.attrs.get('name') == 'robots' and 'noindex' in n.attrs.get('content', '') for n in nodes(ROOT / name)), f'Utility page must be noindex: {name}')
-print(f'SEO checks passed: {len(urls)} canonical sitemap routes, static EN/UK, shared identities; six 1200px screenshots: {total:,} bytes.')
+print(f'SEO checks passed: {len(urls)} canonical sitemap routes, static EN/UK, shared identities; {len(manifest)} 1200px screenshots: {total:,} bytes.')
